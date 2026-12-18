@@ -20,13 +20,6 @@
     },
     "schedule": [
       {
-        "date": "2026-12-18 19:30",
-        "title": "눈콘 Vol.9 · 첫콘",
-        "place": "올림픽공원 티켓링크 라이브 아레나",
-        "source": "공식 위버스",
-        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
-      },
-      {
         "date": "2026-12-19 18:00",
         "title": "눈콘 Vol.9 · 중콘",
         "place": "올림픽공원 티켓링크 라이브 아레나",
@@ -97,6 +90,24 @@
         "title": "눈콘 Vol.9 시야제한석 추가 오픈",
         "source": "공식 위버스",
         "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
+      },
+      {
+        "date": "2026-12-18 16:30",
+        "title": "눈콘 Vol.9 시야제한석 2차 현장판매 (당일 회차·매진 시 종료)",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41959?hl=ko"
+      },
+      {
+        "date": "2026-12-19 15:00",
+        "title": "눈콘 Vol.9 시야제한석 2차 현장판매 (당일 회차·매진 시 종료)",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41959?hl=ko"
+      },
+      {
+        "date": "2026-12-20 14:00",
+        "title": "눈콘 Vol.9 시야제한석 2차 현장판매 (당일 회차·매진 시 종료)",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41959?hl=ko"
       }
     ]
   },
@@ -127,6 +138,18 @@
     ],
     "tickets": [
       {
+        "date": "2026-12-11 16:00",
+        "title": "Onknown 팬클럽 선예매 사전 인증 시작 (12/15 16:59까지)",
+        "source": "공식 예매처 공지 기록",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2026-12-14 09:00",
+        "title": "Onknown 휠체어석 팬클럽 선예매 (12/15 16:59까지)",
+        "source": "공식 예매처 공지 기록",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
         "date": "2026-12-14 20:00",
         "title": "Onknown 서울 앙코르 팬클럽 선예매",
         "source": "공식 예매처",
@@ -137,7 +160,31 @@
         "title": "Onknown 서울 앙코르 일반예매",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2026-12-16 09:00",
+        "title": "Onknown 휠체어석 일반예매",
+        "source": "공식 예매처 공지 기록",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2026-12-17 17:00",
+        "title": "Onknown VIP 기존 배송 예매자 동일좌석 재예매 시작 (12/27 23:59까지·현장수령 변경)",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2026-12-27 23:59",
+        "title": "Onknown VIP 동일좌석 재예매 마감 (기존 배송 예매자만)",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
-    ]
+    ],
+    "last_video": {
+      "title": "[Stage] LEECHANGSUB ‘초록별’ @2026 LEECHANGSUB SOLO CONCERT ‘Unknown’",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=sCY7zNbqtpk",
+      "thumb": "https://i.ytimg.com/vi/sCY7zNbqtpk/hqdefault.jpg"
+    }
   }
 ]
