@@ -42,7 +42,10 @@ def fans():
    try:
     e=feedparser.parse(get('https://www.youtube.com/feeds/videos.xml',params={'channel_id':cid}).content).entries[0]; vid=e.yt_videoid;videos=[dict(title=e.title,date=e.published[:10],url=e.link,thumb=f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg')]
    except Exception as e:print(e)
-  result.append(dict(name=f['name'],schedule=[s for s in f.get('schedule',[]) if s.get('date','')[:10]>=str(end.date()) and s.get('url','').startswith('https://')],videos=videos))
+  if not videos and f.get('last_video'):
+   videos=[dict(f['last_video'],cached=True)]
+  schedule=sorted([s for s in f.get('schedule',[]) if s.get('end_date',s.get('date',''))[:10]>=str(end.date()) and s.get('url','').startswith('https://')],key=lambda s:s['date'])
+  result.append(dict(name=f['name'],schedule=schedule,videos=videos,channel_url='https://www.youtube.com/channel/'+cid if cid else '',official_links=f.get('official_links',[])))
  return result
 
 def main():

@@ -1,1 +1,108 @@
-[{"name":"김준수","channel_id":"","schedule":[]},{"name":"이창섭","channel_id":"","schedule":[]}]
+[
+  {
+    "name": "김준수",
+    "channel_id": "UCdk_-wGLorR0-81Nxj0w_VA",
+    "official_links": [
+      {
+        "name": "위버스",
+        "url": "https://weverse.io/kimjunsu/media?hl=ko"
+      },
+      {
+        "name": "소속사",
+        "url": "https://palmtree.is/"
+      }
+    ],
+    "last_video": {
+      "title": "XIA가 페스티벌에 가면⋆｡˚✩♬ I 김준수 vlog",
+      "date": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=XCY6YutFxMg",
+      "thumb": "https://i.ytimg.com/vi/XCY6YutFxMg/hqdefault.jpg"
+    },
+    "schedule": [
+      {
+        "date": "2026-12-18 19:30",
+        "title": "눈콘 Vol.9 · 첫콘",
+        "place": "올림픽공원 티켓링크 라이브 아레나",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
+      },
+      {
+        "date": "2026-12-19 18:00",
+        "title": "눈콘 Vol.9 · 중콘",
+        "place": "올림픽공원 티켓링크 라이브 아레나",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
+      },
+      {
+        "date": "2026-12-20 17:00",
+        "title": "눈콘 Vol.9 · 막콘",
+        "place": "올림픽공원 티켓링크 라이브 아레나",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
+      },
+      {
+        "date": "2027-01-01 18:00",
+        "title": "JX CORE 부산 앙코르 · 첫콘",
+        "place": "BEXCO 제1전시장 1·2홀",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41173?hl=ko"
+      },
+      {
+        "date": "2027-01-02 17:00",
+        "title": "JX CORE 부산 앙코르 · 중콘",
+        "place": "BEXCO 제1전시장 1·2홀",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41173?hl=ko"
+      },
+      {
+        "date": "2027-01-03 17:00",
+        "title": "JX CORE 부산 앙코르 · 막콘",
+        "place": "BEXCO 제1전시장 1·2홀",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41173?hl=ko"
+      },
+      {
+        "date": "2027-01-09 17:00",
+        "title": "제13회 이데일리 문화대상 갈라콘서트",
+        "place": "세종문화회관 대극장",
+        "source": "주최사 이데일리",
+        "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02696166645679504"
+      },
+      {
+        "date": "2027-01-16",
+        "title": "뮤지컬 모차르트! · 볼프강 역 캐스팅 (개인 회차 별도 확인)",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017078",
+        "end_date": "2027-03-14",
+        "display_date": "2027-01-16 ~ 03-14 (전체 공연 기간)"
+      }
+    ]
+  },
+  {
+    "name": "이창섭",
+    "channel_id": "UCycx2ChXHC9bPXoyrPr98cg",
+    "official_links": [
+      {
+        "name": "소속사",
+        "url": "https://fantagiosms.cafe24.com/news/release/?p=386796"
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2027-01-30 18:00",
+        "title": "Onknown 서울 앙코르 · 첫콘",
+        "place": "장충체육관",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2027-01-31 17:00",
+        "title": "Onknown 서울 앙코르 · 막콘",
+        "place": "장충체육관",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      }
+    ]
+  }
+]
