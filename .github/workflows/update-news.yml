@@ -4,10 +4,17 @@ name: Morning newsletter
 on:
   schedule:
     - cron: '10 23 * * *'
+  push:
+    branches: [main]
+    paths: ['morning_news_auto/daily.json']
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: morning-newsletter
+  cancel-in-progress: false
 
 jobs:
   update:
