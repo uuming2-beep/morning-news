@@ -78,6 +78,26 @@
         "end_date": "2027-03-14",
         "display_date": "2027-01-16 ~ 03-14 (전체 공연 기간)"
       }
+    ],
+    "tickets": [
+      {
+        "date": "2026-12-08 14:00",
+        "title": "모차르트! 1차 멤버십 선예매",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2026-12-09 11:00",
+        "title": "모차르트! 1차 일반예매",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2026-12-14 19:00",
+        "title": "눈콘 Vol.9 시야제한석 추가 오픈",
+        "source": "공식 위버스",
+        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
+      }
     ]
   },
   {
@@ -101,6 +121,20 @@
         "date": "2027-01-31 17:00",
         "title": "Onknown 서울 앙코르 · 막콘",
         "place": "장충체육관",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      }
+    ],
+    "tickets": [
+      {
+        "date": "2026-12-14 20:00",
+        "title": "Onknown 서울 앙코르 팬클럽 선예매",
+        "source": "공식 예매처",
+        "url": "https://nol.yanolja.com/ticket/products/26017268"
+      },
+      {
+        "date": "2026-12-15 20:00",
+        "title": "Onknown 서울 앙코르 일반예매",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
