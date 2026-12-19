@@ -10,6 +10,10 @@
       {
         "name": "소속사",
         "url": "https://palmtree.is/"
+      },
+      {
+        "name": "공식 X",
+        "url": "https://x.com/Junsu_PALMTREE"
       }
     ],
     "last_video": {
@@ -19,13 +23,6 @@
       "thumb": "https://i.ytimg.com/vi/XCY6YutFxMg/hqdefault.jpg"
     },
     "schedule": [
-      {
-        "date": "2026-12-19 18:00",
-        "title": "눈콘 Vol.9 · 중콘",
-        "place": "올림픽공원 티켓링크 라이브 아레나",
-        "source": "공식 위버스",
-        "url": "https://weverse.io/kimjunsu/notice/41797?hl=ko"
-      },
       {
         "date": "2026-12-20 17:00",
         "title": "눈콘 Vol.9 · 막콘",
@@ -64,24 +61,73 @@
       },
       {
         "date": "2027-01-16",
-        "title": "뮤지컬 모차르트! · 볼프강 역 캐스팅 (개인 회차 별도 확인)",
+        "title": "뮤지컬 모차르트! · 전체 공연 기간 (1차 김준수 회차 아래 별도 표기)",
         "place": "예술의전당 오페라극장",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017078",
         "end_date": "2027-03-14",
         "display_date": "2027-01-16 ~ 03-14 (전체 공연 기간)"
+      },
+      {
+        "date": "2027-01-16 19:00",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-19 19:30",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-22 14:00",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-24 15:00",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-27 19:30",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-29 19:30",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-01-31 15:00",
+        "title": "뮤지컬 모차르트! · 김준수 볼프강",
+        "place": "예술의전당 오페라극장",
+        "source": "공식 예매처 캐스팅 일정",
+        "url": "https://nol.yanolja.com/ticket/products/26017078"
       }
     ],
     "tickets": [
       {
         "date": "2026-12-08 14:00",
-        "title": "모차르트! 1차 멤버십 선예매",
+        "title": "모차르트! 1차 EMK 멤버십 선예매 (18:00까지, 1/16~1/31 회차)",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017078"
       },
       {
         "date": "2026-12-09 11:00",
-        "title": "모차르트! 1차 일반예매",
+        "title": "모차르트! 1차 일반예매 (1/16~1/31 회차)",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017078"
       },
@@ -118,9 +164,31 @@
       {
         "name": "소속사",
         "url": "https://fantagiosms.cafe24.com/news/release/?p=386796"
+      },
+      {
+        "name": "공식 X",
+        "url": "https://x.com/LeeCS_Official"
+      },
+      {
+        "name": "공식 프롬",
+        "url": "https://fromm.my/fnTON2"
       }
     ],
     "schedule": [
+      {
+        "date": "2026-12-26 14:00",
+        "title": "Lee;Make 발매 기념 영상통화·대면 포토카드 팬사인회 (2부는 1부 종료 후)",
+        "place": "케이팝투게더 · 대면 장소 당첨자 안내",
+        "source": "공식 X",
+        "url": "https://x.com/LeeCS_Official/status/2129805624884199466"
+      },
+      {
+        "date": "2026-12-27 14:00",
+        "title": "Lee;Make 발매 기념 D.I.Y·대면 팬사인회",
+        "place": "에버라인 · 장소 당첨자 안내",
+        "source": "공식 X",
+        "url": "https://x.com/LeeCS_Official/status/2130890455735054460"
+      },
       {
         "date": "2027-01-30 18:00",
         "title": "Onknown 서울 앙코르 · 첫콘",
@@ -137,6 +205,24 @@
       }
     ],
     "tickets": [
+      {
+        "date": "2026-12-07 14:00",
+        "title": "케이팝투게더 팬사인회 응모 (12/9 23:59까지)",
+        "source": "공식 X",
+        "url": "https://x.com/LeeCS_Official/status/2129805624884199466"
+      },
+      {
+        "date": "2026-12-08 23:59",
+        "title": "Onknown 선예매 대상 멤버십 가입 마감",
+        "source": "공식 프롬",
+        "url": "https://fromm.my/fnTON2"
+      },
+      {
+        "date": "2026-12-10 14:00",
+        "title": "에버라인 D.I.Y·대면 팬사인회 응모 (12/13 23:59까지)",
+        "source": "공식 X",
+        "url": "https://x.com/LeeCS_Official/status/2130890455735054460"
+      },
       {
         "date": "2026-12-11 16:00",
         "title": "Onknown 팬클럽 선예매 사전 인증 시작 (12/15 16:59까지)",
@@ -181,10 +267,10 @@
       }
     ],
     "last_video": {
-      "title": "[Stage] LEECHANGSUB ‘초록별’ @2026 LEECHANGSUB SOLO CONCERT ‘Unknown’",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=sCY7zNbqtpk",
-      "thumb": "https://i.ytimg.com/vi/sCY7zNbqtpk/hqdefault.jpg"
+      "title": "[Behind] 이 노래 듣고 당신 덕분에 살아가는 그 하루를 살아봅시다🥰 l ‘내가 죽으려고 생각한 것은’ Recording & LIVE CLIP Behind",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=SQorN07P5XM",
+      "thumb": "https://i.ytimg.com/vi/SQorN07P5XM/hqdefault.jpg"
     }
   }
 ]
