@@ -113,16 +113,16 @@
     ],
     "tickets": [
       {
-        "date": "2026-12-08 14:00",
-        "title": "모차르트! 1차 EMK 멤버십 선예매 (18:00까지, 1/16~1/31 회차)",
-        "source": "공식 예매처",
-        "url": "https://nol.yanolja.com/ticket/products/26017078"
-      },
-      {
         "date": "2026-12-09 11:00",
         "title": "모차르트! 1차 일반예매 (1/16~1/31 회차)",
         "source": "공식 예매처",
         "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2026-12-10 10:00",
+        "title": "제13회 이데일리 문화대상 일반예매 (얼리버드 12/17 10:00까지)",
+        "source": "세종문화회관 공식 공지",
+        "url": "https://www.sejongpac.or.kr/portal/bbs/B0000049/view.do?menuNo=200440&nttId=50281&pageIndex=1&searchCnd=1"
       },
       {
         "date": "2026-12-14 19:00",
@@ -183,6 +183,13 @@
         "url": "https://x.com/LeeCS_Official/status/2130890455735054460"
       },
       {
+        "date": "2026-12-29",
+        "title": "웹예능 엄격한총회 EP.03 공개 (시간 미공개)",
+        "place": "라꼰즈 유튜브",
+        "source": "이창섭 공식 X · 예고편",
+        "url": "https://x.com/LeeCS_Official/status/2135344066175111256"
+      },
+      {
         "date": "2027-01-30 18:00",
         "title": "Onknown 서울 앙코르 · 첫콘",
         "place": "장충체육관",
@@ -198,12 +205,6 @@
       }
     ],
     "tickets": [
-      {
-        "date": "2026-12-08 23:59",
-        "title": "Onknown 선예매 대상 멤버십 가입 마감",
-        "source": "공식 프롬",
-        "url": "https://fromm.my/fnTON2"
-      },
       {
         "date": "2026-12-10 14:00",
         "title": "에버라인 D.I.Y·대면 팬사인회 응모 (12/13 23:59까지)",
@@ -254,10 +255,10 @@
       }
     ],
     "last_video": {
-      "title": "[Behind] 이 노래 듣고 당신 덕분에 살아가는 그 하루를 살아봅시다🥰 l ‘내가 죽으려고 생각한 것은’ Recording & LIVE CLIP Behind",
-      "date": "2026-12-19",
-      "url": "https://www.youtube.com/watch?v=SQorN07P5XM",
-      "thumb": "https://i.ytimg.com/vi/SQorN07P5XM/hqdefault.jpg"
+      "title": "[Behind] 집밥같이 따뜻한 올해 함께 보냅시다🍚 l 2027 Season's Greeting Behind",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=Eenlk7n4Aus",
+      "thumb": "https://i.ytimg.com/vi/Eenlk7n4Aus/hqdefault.jpg"
     }
   }
 ]
