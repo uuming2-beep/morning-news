@@ -132,13 +132,6 @@
     ],
     "schedule": [
       {
-        "date": "2026-12-27 14:00",
-        "title": "Lee;Make 발매 기념 D.I.Y·대면 팬사인회",
-        "place": "에버라인 · 장소 당첨자 안내",
-        "source": "공식 X",
-        "url": "https://x.com/LeeCS_Official/status/2130890455735054460"
-      },
-      {
         "date": "2026-12-29",
         "title": "웹예능 엄격한총회 EP.03 공개 (시간 미공개)",
         "place": "라꼰즈 유튜브",
@@ -160,14 +153,7 @@
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
     ],
-    "tickets": [
-      {
-        "date": "2026-12-27 23:59",
-        "title": "Onknown VIP 동일좌석 재예매 마감 (기존 배송 예매자만)",
-        "source": "공식 예매처",
-        "url": "https://nol.yanolja.com/ticket/products/26017268"
-      }
-    ],
+    "tickets": [],
     "last_video": {
       "title": "올해 크리스마스 트리는 zz6섭으로 대체합니다🎄",
       "date": "2026-12-24",
