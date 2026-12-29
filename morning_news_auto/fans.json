@@ -17,10 +17,10 @@
       }
     ],
     "last_video": {
-      "title": "XIA가 페스티벌에 가면⋆｡˚✩♬ I 김준수 vlog",
-      "date": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=XCY6YutFxMg",
-      "thumb": "https://i.ytimg.com/vi/XCY6YutFxMg/hqdefault.jpg"
+      "title": "𝐃 𝐞 𝐫　𝐓 𝐨 𝐝, 마지막 춤을 청합니다 I 김준수 vlog",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=oVxaDxt4y-E",
+      "thumb": "https://i.ytimg.com/vi/oVxaDxt4y-E/hqdefault.jpg"
     },
     "schedule": [
       {
@@ -132,11 +132,11 @@
     ],
     "schedule": [
       {
-        "date": "2026-12-29",
-        "title": "웹예능 엄격한총회 EP.03 공개 (시간 미공개)",
-        "place": "라꼰즈 유튜브",
-        "source": "라꼰즈 공식 유튜브 예고편",
-        "url": "https://www.youtube.com/watch?v=MYvFT6WNYlQ"
+        "date": "2027-01-09 18:30",
+        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 팬사인회",
+        "place": "장소 미공개 · 에버라인",
+        "source": "이창섭 공식 X",
+        "url": "https://x.com/LeeCS_Official/status/2137413622095863988"
       },
       {
         "date": "2027-01-30 18:00",
@@ -153,7 +153,26 @@
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
     ],
-    "tickets": [],
+    "tickets": [
+      {
+        "date": "2026-12-30 23:59",
+        "title": "Lee;Make 영상통화 응모 마감",
+        "source": "에버라인 공식 판매처",
+        "url": "https://everlineshop.com/s/jQBYWrT"
+      },
+      {
+        "date": "2026-12-30 23:59",
+        "title": "Lee;Make 대면 팬사인회 응모 마감",
+        "source": "에버라인 공식 판매처",
+        "url": "https://everlineshop.com/s/lf6qCwO"
+      },
+      {
+        "date": "2026-12-30 23:59",
+        "title": "Lee;Make 원데이 클래스 응모 마감",
+        "source": "에버라인 공식 판매처",
+        "url": "https://everlineshop.com/s/TdFqtH4"
+      }
+    ],
     "last_video": {
       "title": "올해 크리스마스 트리는 zz6섭으로 대체합니다🎄",
       "date": "2026-12-25",
