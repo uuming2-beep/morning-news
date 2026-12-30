@@ -24,6 +24,13 @@
     },
     "schedule": [
       {
+        "date": "2026-12-31 19:15",
+        "title": "2026 KBS 연기대상 · 축하무대 출연 보도(방송 시작 시각, 개인 무대 시각 미공개)",
+        "place": "KBS2 생방송 · KBS홀",
+        "source": "KBS 공식 편성 · 출연은 언론 보도(공식 출연 공지 미확인)",
+        "url": "https://program.kbs.co.kr/2tv/drama/2026dramaawards/pc/index.html"
+      },
+      {
         "date": "2027-01-01 18:00",
         "title": "JX CORE 부산 앙코르 · 첫콘",
         "place": "BEXCO 제1전시장 1·2홀",
@@ -109,6 +116,15 @@
         "place": "예술의전당 오페라극장",
         "source": "공식 예매처 캐스팅 일정",
         "url": "https://nol.yanolja.com/ticket/products/26017078"
+      },
+      {
+        "date": "2027-03-24",
+        "end_date": "2027-06-13",
+        "display_date": "2027-03-24 ~ 06-13 (전체 공연 기간)",
+        "title": "뮤지컬 세이렌 · 김준수 로이드 발렌타인 캐스팅 (개별 회차 미공개)",
+        "place": "샤롯데씨어터",
+        "source": "김준수 공식 X",
+        "url": "https://x.com/Junsu_PALMTREE/status/2137360560379637925"
       }
     ],
     "tickets": []
@@ -153,26 +169,7 @@
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
     ],
-    "tickets": [
-      {
-        "date": "2026-12-30 23:59",
-        "title": "Lee;Make 영상통화 응모 마감",
-        "source": "에버라인 공식 판매처",
-        "url": "https://everlineshop.com/s/jQBYWrT"
-      },
-      {
-        "date": "2026-12-30 23:59",
-        "title": "Lee;Make 대면 팬사인회 응모 마감",
-        "source": "에버라인 공식 판매처",
-        "url": "https://everlineshop.com/s/lf6qCwO"
-      },
-      {
-        "date": "2026-12-30 23:59",
-        "title": "Lee;Make 원데이 클래스 응모 마감",
-        "source": "에버라인 공식 판매처",
-        "url": "https://everlineshop.com/s/TdFqtH4"
-      }
-    ],
+    "tickets": [],
     "last_video": {
       "title": "올해 크리스마스 트리는 zz6섭으로 대체합니다🎄",
       "date": "2026-12-25",
