@@ -24,13 +24,6 @@
     },
     "schedule": [
       {
-        "date": "2026-12-31 19:15",
-        "title": "2026 KBS 연기대상 · 축하무대 출연 보도(방송 시작 시각, 개인 무대 시각 미공개)",
-        "place": "KBS2 생방송 · KBS홀",
-        "source": "KBS 공식 편성 · 출연은 언론 보도(공식 출연 공지 미확인)",
-        "url": "https://program.kbs.co.kr/2tv/drama/2026dramaawards/pc/index.html"
-      },
-      {
         "date": "2027-01-01 18:00",
         "title": "JX CORE 부산 앙코르 · 첫콘",
         "place": "BEXCO 제1전시장 1·2홀",
@@ -155,6 +148,20 @@
         "url": "https://x.com/LeeCS_Official/status/2137413622095863988"
       },
       {
+        "date": "2027-01-10 14:00",
+        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 영상통화 이벤트",
+        "place": "온라인 · 제이제이뮤즈",
+        "source": "제이제이뮤즈 공식 공지",
+        "url": "https://www.jjmuze.com/board/board.html?code=mpon_board3&lock=N&num1=999013&num2=00000&page=1&type=v"
+      },
+      {
+        "date": "2027-01-10 15:00",
+        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 대면 팬사인회",
+        "place": "당첨자 개별 안내 · 제이제이뮤즈",
+        "source": "제이제이뮤즈 공식 공지",
+        "url": "https://www.jjmuze.com/board/board.html?code=mpon_board3&lock=N&num1=999013&num2=00000&page=1&type=v"
+      },
+      {
         "date": "2027-01-30 18:00",
         "title": "Onknown 서울 앙코르 · 첫콘",
         "place": "장충체육관",
@@ -169,12 +176,25 @@
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
     ],
-    "tickets": [],
+    "tickets": [
+      {
+        "date": "2027-01-01 23:59",
+        "title": "Lee;Make 영상통화 이벤트 응모 마감",
+        "source": "제이제이뮤즈 공식 판매처",
+        "url": "https://www.jjmuze.com/shop/shopdetail.html?GfDT=bm95W14%3D&branduid=10320377&mcode=001&scode=&search=&special=3&xcode=005"
+      },
+      {
+        "date": "2027-01-01 23:59",
+        "title": "Lee;Make 대면 팬사인회 응모 마감",
+        "source": "제이제이뮤즈 공식 판매처",
+        "url": "https://www.jjmuze.com/shop/shopdetail.html?GfDT=bml1W18%3D&branduid=10320376&mcode=001&scode=&search=&special=3&xcode=005"
+      }
+    ],
     "last_video": {
-      "title": "올해 크리스마스 트리는 zz6섭으로 대체합니다🎄",
-      "date": "2026-12-25",
-      "url": "https://www.youtube.com/shorts/8O0XRMVa_VU",
-      "thumb": "https://i.ytimg.com/vi/8O0XRMVa_VU/hqdefault.jpg"
+      "title": "[Behind] 이 마을에서는 이장님이 콘서트를 잘함👍 l ‘Unknown’ Concert Tour Behind",
+      "date": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=1ePDHaw7xLw",
+      "thumb": "https://i.ytimg.com/vi/1ePDHaw7xLw/hqdefault.jpg"
     }
   }
 ]
