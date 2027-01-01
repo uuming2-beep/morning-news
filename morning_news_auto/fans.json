@@ -24,13 +24,6 @@
     },
     "schedule": [
       {
-        "date": "2027-01-01 18:00",
-        "title": "JX CORE 부산 앙코르 · 첫콘",
-        "place": "BEXCO 제1전시장 1·2홀",
-        "source": "공식 위버스",
-        "url": "https://weverse.io/kimjunsu/notice/41173?hl=ko"
-      },
-      {
         "date": "2027-01-02 17:00",
         "title": "JX CORE 부산 앙코르 · 중콘",
         "place": "BEXCO 제1전시장 1·2홀",
@@ -141,11 +134,26 @@
     ],
     "schedule": [
       {
+        "date": "2027-01-09",
+        "display_date": "2027-01-09 (대면 사인회 종료 후)",
+        "title": "Lee;Make 발매 기념 원데이 클래스",
+        "place": "당첨자 개별 안내 · 에버라인",
+        "source": "공식 판매처 에버라인",
+        "url": "https://t.co/JOgixiGddo"
+      },
+      {
         "date": "2027-01-09 18:30",
-        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 팬사인회",
-        "place": "장소 미공개 · 에버라인",
+        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 영상통화 이벤트",
+        "place": "온라인 · 에버라인",
         "source": "이창섭 공식 X",
         "url": "https://x.com/LeeCS_Official/status/2137413622095863988"
+      },
+      {
+        "date": "2027-01-09 19:00",
+        "title": "Lee;Make (Fragmenta Amoris) 발매 기념 대면 팬사인회",
+        "place": "당첨자 개별 안내 · 에버라인",
+        "source": "공식 판매처 에버라인",
+        "url": "https://t.co/gs2LkRHpOL"
       },
       {
         "date": "2027-01-10 14:00",
@@ -176,20 +184,7 @@
         "url": "https://nol.yanolja.com/ticket/products/26017268"
       }
     ],
-    "tickets": [
-      {
-        "date": "2027-01-01 23:59",
-        "title": "Lee;Make 영상통화 이벤트 응모 마감",
-        "source": "제이제이뮤즈 공식 판매처",
-        "url": "https://www.jjmuze.com/shop/shopdetail.html?GfDT=bm95W14%3D&branduid=10320377&mcode=001&scode=&search=&special=3&xcode=005"
-      },
-      {
-        "date": "2027-01-01 23:59",
-        "title": "Lee;Make 대면 팬사인회 응모 마감",
-        "source": "제이제이뮤즈 공식 판매처",
-        "url": "https://www.jjmuze.com/shop/shopdetail.html?GfDT=bml1W18%3D&branduid=10320376&mcode=001&scode=&search=&special=3&xcode=005"
-      }
-    ],
+    "tickets": [],
     "last_video": {
       "title": "[Behind] 이 마을에서는 이장님이 콘서트를 잘함👍 l ‘Unknown’ Concert Tour Behind",
       "date": "2026-12-30",
